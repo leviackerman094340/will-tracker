@@ -1,0 +1,86 @@
+{
+  "financial": {
+    "crypto": [
+      { "symbol": "ETH", "amount": 40, "price": 3500, "currency": "USD" },
+      { "symbol": "LINK", "amount": 50, "price": 25, "currency": "USD" },
+      { "symbol": "ARB", "amount": 10000, "price": 1.2, "currency": "USD" }
+    ],
+    "cash": [
+      { "source": "Rev", "amount": 1000, "currency": "USD" },
+      { "source": "Wise", "amount": 14000, "currency": "USD" }
+    ],
+    "monthlySpendings": [
+      { "category": "Home", "amount": 500, "currency": "USD" },
+      { "category": "Bike", "amount": 3000, "currency": "THB" }
+    ],
+    "income": [
+      { "source": "Salary", "amount": 5000, "currency": "LEI" }
+    ]
+  },
+  "dailyActivities": {
+    "checklist": [
+      { "id": "train", "label": "Train", "completed": false },
+      { "id": "eat", "label": "Eat", "completed": false },
+      { "id": "talk", "label": "Talk slow deep voice", "completed": false },
+      { "id": "smile", "label": "Smile", "completed": false },
+      { "id": "still", "label": "Behave - stand still", "completed": false },
+      { "id": "gestures", "label": "Behave - small gestures", "completed": false },
+      { "id": "breath", "label": "Breath", "completed": false },
+      { "id": "present", "label": "Be present and aware", "completed": false },
+      { "id": "ready", "label": "Ready DTF", "completed": false },
+      { "id": "relax", "label": "Relax", "completed": false }
+    ],
+    "personalBranding": {
+      "traits": [
+        "authentic", "genuine", "curious", "testosterone", 
+        "patience", "fun", "active", "mysterious"
+      ],
+      "archetype": "Sovereign Individual",
+      "psyops": []
+    }
+  },
+  "nutrition": {
+    "categories": {
+      "protein": [
+        { "name": "Chicken", "completed": false },
+        { "name": "Beef", "completed": false },
+        { "name": "Tuna", "completed": false },
+        { "name": "Sardines", "completed": false },
+        { "name": "Egg", "completed": false },
+        { "name": "Greek yogurt", "completed": false },
+        { "name": "Whey", "completed": false },
+        { "name": "Milk", "completed": false },
+        { "name": "Organs", "completed": false }
+      ],
+      "carbs": [
+        { "name": "Somtam", "completed": false },
+        { "name": "Rice", "completed": false },
+        { "name": "Soup", "completed": false },
+        { "name": "Kimchi", "completed": false },
+        { "name": "Carrot", "completed": false }
+      ],
+      "fats": [
+        { "name": "Avocado", "completed": false },
+        { "name": "Olive oil", "completed": false }
+      ],
+      "fruits": [
+        { "name": "Orange", "completed": false },
+        { "name": "Papaya", "completed": false },
+        { "name": "Banana", "completed": false },
+        { "name": "Pomegranate", "completed": false }
+      ],
+      "other": [
+        { "name": "Pumpkin seeds", "completed": false },
+        { "name": "Teas", "completed": false },
+        { "name": "Sare", "completed": false },
+        { "name": "Jumate plic", "completed": false },
+        { "name": "Electroliți", "completed": false },
+        { "name": "Coconut water", "completed": false }
+      ]
+    }
+  },
+  "settings": {
+    "currency": "USD",
+    "theme": "dark"
+  }
+}
